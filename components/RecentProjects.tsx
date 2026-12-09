@@ -1,5 +1,7 @@
 "use client";
 
+import { FaAward } from "react-icons/fa6";
+
 import { publications } from "@/data";
 
 const RecentProjects = () => {
@@ -31,6 +33,12 @@ const RecentProjects = () => {
 
               {/* Content */}
               <div className="flex-1 text-center sm:text-left">
+                {item.award && (
+                  <span className="inline-flex items-center gap-2 mb-3 px-3 py-1 text-xs sm:text-sm font-medium rounded-full bg-[#10132E] border border-purple/40 text-purple">
+                    <FaAward />
+                    {item.award}
+                  </span>
+                )}
                 <h2 className="font-bold text-lg sm:text-xl lg:text-2xl text-white group-hover:text-purple transition-colors duration-300 leading-tight">
                   {item.title}
                 </h2>

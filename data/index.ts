@@ -40,8 +40,8 @@ export const gridItems = [
   },
   {
     id: 4,
-    title: "Tech enthusiast with a passion for development.",
-    description: "",
+    title: "IEEE Best Student Paper Award winner, 2024",
+    description: "RAG-based NLP research",
     className: "lg:col-span-2 md:col-span-3 md:row-span-1",
     imgClassName: "",
     titleClassName: "justify-start",
@@ -61,7 +61,7 @@ export const gridItems = [
   },
   {
     id: 6,
-    title: "Are you open to starting a project together?",
+    title: "Have a role or a project in mind? Let's talk.",
     description: "",
     className: "lg:col-span-2 md:col-span-3 md:row-span-1",
     imgClassName: "",
@@ -115,6 +115,7 @@ export const publications = [
     id: 1,
     title: "Centralized and Labeled Academic Journal Library Using Machine Learning & Deep Learning Approaches",
     source: "ieeexplore.ieee.org",
+    award: "Best Student Paper Award, IEEE ICIPRoB 2024",
     thumbnail: "/ieee.png",
     link: "https://ieeexplore.ieee.org/document/10544300",
   },
@@ -127,96 +128,71 @@ export const publications = [
   }
 ];
 
-export const testimonials = [
-  {
-    quote:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
-  },
-  {
-    quote:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
-  },
-  {
-    quote:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
-  },
-  {
-    quote:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
-  },
-  {
-    quote:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
-  },
-];
-
-export const companies = [
-  {
-    id: 1,
-    name: "cloudinary",
-    img: "/cloud.svg",
-    nameImg: "/cloudName.svg",
-  },
-  {
-    id: 2,
-    name: "appwrite",
-    img: "/app.svg",
-    nameImg: "/appName.svg",
-  },
-  {
-    id: 3,
-    name: "HOSTINGER",
-    img: "/host.svg",
-    nameImg: "/hostName.svg",
-  },
-  {
-    id: 4,
-    name: "stream",
-    img: "/s.svg",
-    nameImg: "/streamName.svg",
-  },
-  {
-    id: 5,
-    name: "docker.",
-    img: "/dock.svg",
-    nameImg: "/dockerName.svg",
-  },
-];
-
 export const workExperience = [
   {
     id: 1,
-    title: "Software Engineer @Exam Genius FZCO",
-    desc: "Software engineer at Exam Genius (FZCO) with hands-on expertise in Vue 3, Laravel, MySQL, REST APIs, Auth0, and AWS S3, currently delivering a scalable LMS Student Portal for the THESSA platform. Developing the Core Shell, Class Experience, and Authentication modules, along with foundational Cross-Cutting Concerns (design token system, Axios HTTP client, error boundaries, empty and loading states) that power every feature across the portal. Implemented secure authentication flows using Auth0 with Laravel Sanctum, XSS-safe Vuex token storage, CSRF handshake, and session keepalive, alongside a centralized Axios client with global interceptors for silent 401 re-auth, 429 backoff, offline detection, and upload progress tracking. Engineered a self-hosted video learning experience using Video.js with S3 signed-URL streaming, resume playback, completion tracking, bookmarks, and in-lesson notes, plus a responsive App Shell with collapsible sidebar, route-aware highlighting, and a Class → Subject → Module hierarchy. Accelerated delivery by integrating AI-assisted tools (Claude, OpenAI Codex, GitHub Copilot) for scaffolding and code review, while collaborating with backend, QA, and product stakeholders in an Agile workflow.",
-    className: "md:col-span-2",
+    title: "Software Engineer",
+    company: "Exam Genius FZCO",
+    period: "Apr 2026 – Present",
+    location: "Colombo, Sri Lanka",
+    summary:
+      "THESSA and ATHENA, an AI-powered learning platform: Student Portal, Teacher Portal and a Python analytics engine",
+    points: [
+      "Built core Student Portal features end to end with Laravel, Vue 3 and MySQL: dashboard, class resources, online classes, grade book, calendar and a real-time class chat.",
+      "Secured the portal with Auth0 and Laravel Sanctum, policy-based authorisation, route guards, CSRF handling and session keepalive, plus a shared Axios client that handles silent re-authentication, rate limiting and offline detection.",
+      "Built self-hosted video lessons with Video.js and AWS S3 signed-URL streaming, including resume playback, completion tracking, bookmarks and in-lesson notes.",
+      "Developed the AI goal planner in the Python / FastAPI analytics engine, which turns a student’s target grades into a weekly study plan, with readiness scoring, feasibility checks and safeguards against forecasting from too little data.",
+      "Built an LLM cost-tracking module that logs every OpenAI call, including calls inside LangGraph agents, with tokens, cost and latency per student and endpoint, using LangChain callbacks and FastAPI middleware.",
+      "Built role-based analytics dashboards (Admin, Teacher, Student, Course and Class Performance) with Vue 3, Pinia and ApexCharts, backed by report card and performance-trend REST APIs for the web and mobile apps, plus an LLM-generated teacher report using RAG over a vector database.",
+      "Led a UI refactor of the Teacher Portal admin modules and created shared Vue 3 components (alerts, skeleton loaders, empty states) now used across both portals.",
+      "Fixed production defects, including a data-loss bug in the MySQL-to-vector-database sync, built a simulation mode to test months of student activity, wrote automated tests with pytest and PHPUnit, and mentored 2 interns.",
+    ],
     thumbnail: "/EG.png",
-    technologies: ["Vue.js", "Laravel", "MySQL", "AWS"],
+    technologies: ["Vue 3", "Laravel", "MySQL", "Python", "FastAPI", "LangChain", "AWS S3"],
   },
   {
     id: 2,
-    title: "Software Engineer @IFS",
-    desc: `Experienced software engineer with strong expertise in Java EE, PL/SQL, React.js, RESTful APIs, and micro-frontend architectures, delivering enterprise-grade aviation maintenance solutions. Developed and enhanced Line and Hangar Maintenance modules within the Maintenance Execution domain, supporting real-world airline operations. Built event-driven frontend components using React.js and implemented backend business logic through Java-based APIs and PL/SQL, along with secure integrations between IFS Supply Chain and third-party systems. Designed and implemented synchronous and asynchronous communication mechanisms, aviation task models using object-oriented principles, and complex workflows such as labor hour tracking, skill validation, and bulk sign-off across web and mobile platforms. Supported end-to-end delivery through CI/CD pipelines using Bitbucket, Docker, and AWS, provided production support by resolving critical defects, and collaborated with business stakeholders, QA teams, and architects while mentoring junior developers and interns.`,
-    className: "md:col-span-2",
+    title: "Software Engineer",
+    company: "IFS R&D International (Pvt) Ltd.",
+    period: "Jul 2024 – Jan 2026",
+    location: "Colombo, Sri Lanka",
+    summary: "Aviation ERP, Maintenance Execution domain",
+    points: [
+      "Developed and enhanced Line Maintenance and Hangar Maintenance modules with Java EE, PL/SQL and Oracle, used in live airline operations.",
+      "Built event-driven frontend components with React.js in a micro-frontend architecture, backed by Java APIs and PL/SQL business logic.",
+      "Designed and implemented RESTful integrations between IFS Supply Chain and third-party systems, using synchronous and asynchronous messaging for fault tolerance, to support stock control and aviation materials management.",
+      "Built core Labor Hours and Skill Validation features (time tracking, controlled work assignments, bulk sign-off workflows and technician skill checks) across web and mobile.",
+      "Integrated Work Orders with Work Tasks using aviation task models and object-oriented inheritance while keeping backward compatibility.",
+      "Improved mobile app offline functionality and optimised application startup time for low-connectivity operational environments.",
+      "Diagnosed and resolved high-priority production issues across multiple releases, working with QA, architects and business stakeholders, and supported delivery through CI/CD pipelines with Bitbucket, Docker and AWS.",
+      "Mentored interns and junior developers through code reviews and clean coding practices.",
+    ],
     thumbnail: "/ifslogo.png",
-    technologies: ["Java EE", "PL/SQL", "React.js", "RESTful APIs"],
+    technologies: ["Java EE", "PL/SQL", "Oracle", "React.js", "RESTful APIs"],
   },
   {
     id: 3,
-    title: "Trainee Software Engineer @Pristine Solutions",
-    desc: "Full-stack developer with hands-on experience in building and enhancing enterprise web applications using Angular, React.js, Node.js, C#, .NET, SAP HANA, and SAP HANA XS JavaScript (XSJS). Actively collaborated with cross-functional development teams to deliver feature enhancements and worked closely with Sri Lankan clients to gather requirements and implement custom solutions. Contributed to multiple projects, including Harcourts Web, Domex, and TPL Web, delivering reliable and scalable business applications.",
-    className: "md:col-span-2",
+    title: "Trainee Software Engineer",
+    company: "Pristine Solutions (Pvt) Ltd.",
+    period: "Jan 2023 – Jul 2023",
+    location: "Colombo, Sri Lanka",
+    summary: "",
+    points: [
+      "Contributed to full-stack enterprise web applications with Angular, React.js, Node.js and C# / .NET, including Harcourts Web, Domex and TPL Web, working directly with clients to gather requirements and deliver enhancements.",
+      "Developed SAP Business One-integrated solutions using SAP HANA, XS JavaScript (XSJS) and REST services, and fixed production issues reported by clients.",
+    ],
     thumbnail: "/pristinelogo.jpg",
-    technologies: ["Angular", "Node.js", "SAP HANA", "XSJS"],
+    technologies: ["Angular", "Node.js", "C# / .NET", "SAP HANA", "XSJS"],
+  },
+];
+
+export const education = [
+  {
+    id: 1,
+    degree: "Bachelor of Science (Hons) in Information Technology",
+    institution: "University of Moratuwa, Sri Lanka",
+    period: "Dec 2024",
+    result: "Second Class Upper Division (GPA: 3.43 / 4.20)",
   },
 ];
 

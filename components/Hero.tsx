@@ -43,7 +43,7 @@ const Hero = () => {
       <div className="flex justify-center relative my-20 z-10">
         <div className="max-w-[89vw] md:max-w-2xl lg:max-w-[60vw] flex flex-col items-center justify-center">
           <p className="uppercase tracking-widest text-xs text-center text-blue-100 max-w-80">
-            Dynamic Web App Powered by Next.js
+            Software Engineer · Colombo, Sri Lanka
           </p>
 
           <div className="mt-8 mb-8">
@@ -60,20 +60,19 @@ const Hero = () => {
            *  change md:text-6xl, add more responsive code
            */}
           <TextGenerateEffect
-            words="Transforming Concepts into Seamless, User-Centric Experiences"
+            words="Building Full-Stack Web Apps and the AI Inside Them"
             className="text-center text-[40px] md:text-5xl lg:text-6xl"
           />
 
           <div className="text-justify md:tracking-wider mb-4 text-sm md:text-lg lg:text-xl max-w-4xl">
             <p>
-              Hello, I&apos;m <span className="text-purple font-semibold">Nipuna Aluthdeniya</span>, a Software Engineer with
-              experience in building and maintaining software solutions.
+              Hello, I&apos;m <span className="text-purple font-semibold">Nipuna Aluthdeniya</span>, a full-stack Software Engineer with <span className="text-purple">2+ years of professional experience</span> building production web applications with <span className="text-purple">Laravel</span>, <span className="text-purple">Vue.js</span> and <span className="text-purple">Java EE</span>, and adding LLM features with <span className="text-purple">Python</span> (<span className="text-purple">FastAPI</span>, <span className="text-purple">LangChain</span>, <span className="text-purple">LangGraph</span>).
             </p>
             <p className="mt-4">
-              Throughout my journey as a developer, I have worked across multiple frontend frameworks including <span className="text-purple">React.js</span>, <span className="text-purple">React TypeScript</span>, <span className="text-purple">Next.js</span>, <span className="text-purple">Vue.js</span>, and <span className="text-purple">Angular</span>, consistently delivering high-quality solutions that meet client expectations. I also bring hands-on experience with backend technologies such as <span className="text-purple">Node.js</span>, <span className="text-purple">Laravel</span>, and <span className="text-purple">Spring Boot</span>, enabling me to contribute effectively across the full stack. My experience spans both independent work and collaborative team environments, highlighting my adaptability and strong communication skills.
+              At <span className="text-purple">Exam Genius</span>, I&apos;m building an AI-powered learning platform end to end, from MySQL schemas and REST APIs to Vue dashboards and an LLM-based study planner. Before that, at <span className="text-purple">IFS</span>, I built ERP modules and REST integrations for airline maintenance that are used in live operations. I have also worked with <span className="text-purple">React.js</span>, <span className="text-purple">Angular</span>, <span className="text-purple">Node.js</span> and <span className="text-purple">Spring Boot</span>, and I back my features with automated tests.
             </p>
             <p className="mt-4">
-              Currently, I am a Software Engineer with over <span className="text-purple">2 years of professional experience</span>, and I am open to opportunities that challenge me, expand my skill set, and allow me to maximize my potential.
+              My research on RAG-based NLP won an <span className="text-purple">IEEE Best Student Paper Award</span>. I enjoy working in Agile (Scrum) teams, and I am open to opportunities that challenge me and help me grow.
             </p>
             <p className="mt-4">
               Outside of work, I enjoy traveling with friends and staying active at the gym, which helps me maintain balance and motivation.

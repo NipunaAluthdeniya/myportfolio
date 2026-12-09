@@ -14,6 +14,7 @@ const Experience = () => {
         {workExperience.map((card) => (
           <Button
             key={card.id}
+            as="div"
             duration={Math.floor(Math.random() * 10000) + 10000}
             borderRadius="1.75rem"
             style={{
@@ -24,24 +25,37 @@ const Experience = () => {
             }}
             className="w-full text-black dark:text-white border-neutral-200 dark:border-slate-800"
           >
-            <div className="flex flex-col sm:flex-row items-center gap-6 p-6">
+            <div className="flex flex-col sm:flex-row items-center sm:items-start gap-6 p-6 w-full">
               {/* Thumbnail */}
               <div className="flex-shrink-0 w-32 h-32 sm:w-36 sm:h-36 rounded-xl overflow-hidden bg-transparent flex items-center justify-center p-4">
                 <img
                   src={card.thumbnail}
-                  alt={card.title}
+                  alt={`${card.company} logo`}
                   className="w-full h-full object-contain"
                 />
               </div>
 
               {/* Content */}
-              <div className="flex-1 text-center sm:text-left">
+              <div className="flex-1 w-full text-center sm:text-left">
                 <h2 className="font-bold text-lg sm:text-xl lg:text-2xl text-white leading-tight">
                   {card.title}
                 </h2>
-                <p className="mt-3 text-sm sm:text-base text-[#BEC1DD] text-justify" style={{ textAlignLast: "left" }}>
-                  {card.desc}
+                <p className="mt-1 text-base sm:text-lg font-medium text-purple">
+                  {card.company}
                 </p>
+                <p className="mt-1 text-sm text-[#8a8fa3]">
+                  {card.period} · {card.location}
+                </p>
+                {card.summary && (
+                  <p className="mt-3 text-sm sm:text-base italic text-[#BEC1DD]">
+                    {card.summary}
+                  </p>
+                )}
+                <ul className="mt-4 space-y-2 list-disc pl-5 text-left text-sm sm:text-base text-[#BEC1DD]">
+                  {card.points.map((point, index) => (
+                    <li key={index}>{point}</li>
+                  ))}
+                </ul>
                 {/* Technologies */}
                 <div className="flex flex-wrap gap-2 mt-4 justify-center sm:justify-start">
                   {card.technologies?.map((tech, index) => (
